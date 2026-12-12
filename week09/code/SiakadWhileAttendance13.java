@@ -3,9 +3,15 @@ import java.util.Scanner;
 public class SiakadWhileAttendance13 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+<<<<<<< HEAD
         
         int score, studentCount, i = 0 ;
         
+=======
+
+        int score, studentCount, i = 0;
+
+>>>>>>> origin/main
         System.out.print("Enter the number of students: ");
         studentCount = sc.nextInt();
 
@@ -17,6 +23,7 @@ public class SiakadWhileAttendance13 {
                 System.out.println("Invalid score. Please enter a valid score !");
                 continue;
             }
+<<<<<<< HEAD
             if (score > 80 && score <=100) {
                 System.out.println("The grade of student " + (i + 1 ) + " is A");
                 System.out.println("Well done, keep up the good work!");
@@ -37,5 +44,28 @@ public class SiakadWhileAttendance13 {
         
         }
     sc.close();
+=======
+
+            if (score > 80 && score <= 100) {
+                System.out.println("The grade of student " + (i + 1) + " is A");
+                System.out.println("Well done, keep up the good work!");
+            } else if (score > 73 && score <= 80) {
+                System.out.println("The grade of student " + (i + 1) + " is B+");
+            } else if (score > 65 && score <= 73) {
+                System.out.println("The grade of student " + (i + 1) + " is B");
+            } else if (score > 60 && score <= 65) {
+                System.out.println("The grade of student " + (i + 1) + " is C+");
+            } else if (score > 50 && score <= 60) {
+                System.out.println("The grade of student " + (i + 1) + " is C");
+            } else if (score > 39 && score <= 50) {
+                System.out.println("The grade of student " + (i + 1) + " is D");
+            } else {
+                System.out.println("The grade of student " + (i + 1) + " is E");
+            }
+            i++;
+        }
+
+        sc.close();
+>>>>>>> origin/main
     }
 }

@@ -1,6 +1,10 @@
 import java.util.Scanner;
 
+<<<<<<< HEAD
 public class assignment2{
+=======
+public class assignment2 {
+>>>>>>> origin/main
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
@@ -30,4 +34,8 @@ public class assignment2{
 
         input.close();
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> origin/main
