@@ -15,18 +15,12 @@ public class assignment1 {
             System.out.print("Enter ticket quantity :");
             ticketQuantity = input.nextInt();
 
-<<<<<<< HEAD
-=======
             // 0 = end of the day
->>>>>>> origin/main
             if (ticketQuantity == 0) {
                 break;
             }
 
-<<<<<<< HEAD
-=======
             // Negative quantity is invalid, ask again
->>>>>>> origin/main
             if (ticketQuantity < 0) {
                 System.out.println("Invalid input! Please try again.");
                 continue;
