@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Fluid Header -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,55:8F3D00,100:ED8B00&height=230&section=header&text=Code-java&fontSize=78&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Java%20Programming%20Fundamentals%20%E2%80%A2%20Practicum%20Archive&descAlignY=63&descSize=19" width="100%" alt="Code-a Banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,55:8F3D00,100:ED8B00&height=230&section=header&text=Code-java&fontSize=78&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Java%20Programming%20Fundamentals%20%E2%80%A2%20Practicum%20Archive&descAlignY=63&descSize=19" width="100%" alt="Code-java Banner" />
 
 <!-- Live Terminal Typing Animation -->
-<a href="https://github.com/Fnyoo/Code-a">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=ED8B00&center=true&vCenter=true&width=760&lines=%24+javac+Code.java+%26%26+java+CodeA;%3E+100%25+Java+%E2%80%A2+Week+01+to+Week+16+%E2%80%A2+126%2B+Commits;%3E+Selection+%7C+Nested+Loops+%7C+1D+%26+2D+Arrays+%7C+Methods;%3E+Informatics+Engineering+%E2%80%A2+Politeknik+Negeri+Malang" alt="Terminal Typing Animation" />
+<a href="https://github.com/Fnyoo/Code-java">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=ED8B00&center=true&vCenter=true&width=760&lines=%24+javac+Code.java+%26%26+java+Code;%3E+100%25+Java+%E2%80%A2+Week+01+to+Week+16+%E2%80%A2+126%2B+Commits;%3E+Selection+%7C+Nested+Loops+%7C+1D+%26+2D+Arrays+%7C+Methods;%3E+Informatics+Engineering+%E2%80%A2+Politeknik+Negeri+Malang" alt="Terminal Typing Animation" />
 </a>
 
 <br/>
@@ -28,7 +28,7 @@
 ---
 
 <div align="center">
-  <img src="./banner.gif" width="100%" alt="Code-java GIF" />
+  <img src="./assets/banner.gif" width="100%" alt="Code-java" />
 </div>
 
 ## ⚡ Overview
@@ -89,7 +89,7 @@
 | [`week02`](./week02) | **Data & Operators** | Variables, primitive types, arithmetic, user input |
 | [`week03`](./week03) | **Sequential Case Studies** | Formula translation and step-by-step logic |
 | [`week05/assignment4`](./week05/assignment4) | **Conditional Selection** | `if-else` statements and `switch-case` routing |
-| [`week06`](./week06) | **Nested Selection** | Multi-tier conditions and boundary validation |
+| [`week06`](./week06) | **Nested Selection** | Multi-tier conditions and input validation |
 | [`week07`](./week07) | **Looping Fundamentals** | Counter & sentinel loops (`for`, `while`, `do-while`) |
 | [`week08`](./week08) | **Nested Loops** | 2D console patterns and multi-cycle iterations |
 | [`week09`](./week09) | **1D Arrays** | Array traversal, min/max search, average calculation |
