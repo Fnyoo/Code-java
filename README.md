@@ -72,10 +72,10 @@
 
 | Phase | Milestone | Weeks Covered | Progress |
 | :---: | :--- | :---: | :---: |
-| **01** | **Foundations & Sequential Logic** | `week01` – `week04_Quizz` | `██████████` **100%** |
-| **02** | **Selection & Loop Control Flow** | `week05` – `week08` | `██████████` **100%** |
-| **03** | **1D/2D Arrays & Evaluations** | `week09` – `week11_quizz` | `██████████` **100%** |
-| **04** | **Modular Functions & Capstone** | `week12` – `week16` | `██████████` **100%** |
+| **01** | **Foundations & Sequential Logic** | `week01` – `week04_Quizz` | ![100%](https://img.shields.io/badge/COMPLETE-100%25-238636?style=flat-square&labelColor=2EA44F) |
+| **02** | **Selection & Loop Control Flow** | `week05` – `week08` | ![100%](https://img.shields.io/badge/COMPLETE-100%25-238636?style=flat-square&labelColor=2EA44F) |
+| **03** | **1D/2D Arrays & Evaluations** | `week09` – `week11_quizz` | ![100%](https://img.shields.io/badge/COMPLETE-100%25-238636?style=flat-square&labelColor=2EA44F) |
+| **04** | **Modular Functions & Capstone** | `week12` – `week16` | ![100%](https://img.shields.io/badge/COMPLETE-100%25-238636?style=flat-square&labelColor=2EA44F) |
 
 <br/>
 
@@ -90,7 +90,7 @@
 | [`week03`](./week03) | **Sequential Case Studies** | Formula translation and step-by-step logic |
 | [`week04_Quizz`](./week04_Quizz) | **Early Evaluation Quiz** | Assessment on sequential logic and operators |
 | [`week05`](./week05) | **Conditional Selection** | `if-else` statements and `switch-case` routing |
-| [`week06`](./week06) | **Nested Selection** | Multi-tier conditions and boundary validation |
+| [`week06`](./week06) | **Nested Selection** | Multi-tier conditions and input validation |
 | [`week07`](./week07) | **Looping Fundamentals** | Counter & sentinel loops (`for`, `while`, `do-while`) |
 | [`week08`](./week08) | **Nested Loops** | 2D console patterns and multi-cycle iterations |
 | [`week09`](./week09) | **1D Arrays** | Array traversal, min/max search, average calculation |
