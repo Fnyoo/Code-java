@@ -5,7 +5,7 @@
 
 <!-- Live Terminal Typing Animation -->
 <a href="https://github.com/Fnyoo/Code-a">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=ED8B00&center=true&vCenter=true&width=760&lines=%24+javac+CodeA.java+%26%26+java+CodeA;%3E+100%25+Java+%E2%80%A2+Week+01+to+Week+16+%E2%80%A2+126%2B+Commits;%3E+Selection+%7C+Nested+Loops+%7C+1D+%26+2D+Arrays+%7C+Methods;%3E+Informatics+Engineering+%E2%80%A2+Politeknik+Negeri+Malang" alt="Terminal Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=ED8B00&center=true&vCenter=true&width=760&lines=%24+javac+Code.java+%26%26+java+CodeA;%3E+100%25+Java+%E2%80%A2+Week+01+to+Week+16+%E2%80%A2+126%2B+Commits;%3E+Selection+%7C+Nested+Loops+%7C+1D+%26+2D+Arrays+%7C+Methods;%3E+Informatics+Engineering+%E2%80%A2+Politeknik+Negeri+Malang" alt="Terminal Typing Animation" />
 </a>
 
 <br/>
