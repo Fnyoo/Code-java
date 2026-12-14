@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Fluid Header -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,55:8F3D00,100:ED8B00&height=230&section=header&text=Code-a&fontSize=78&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Java%20Programming%20Fundamentals%20%E2%80%A2%20Practicum%20Archive&descAlignY=63&descSize=19" width="100%" alt="Code-a Banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,55:8F3D00,100:ED8B00&height=230&section=header&text=Code-java&fontSize=78&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Java%20Programming%20Fundamentals%20%E2%80%A2%20Practicum%20Archive&descAlignY=63&descSize=19" width="100%" alt="Code-a Banner" />
 
 <!-- Live Terminal Typing Animation -->
 <a href="https://github.com/Fnyoo/Code-a">
