@@ -27,6 +27,10 @@
 
 ---
 
+<div align="center">
+  <img src="./banner.gif" width="100%" alt="Code-java GIF" />
+</div>
+
 ## ⚡ Overview
 
 > **Code-java** is a structured **Java** repository documenting lab practicums, coding drills, and algorithmic problem-solving for **Programming Fundamentals (*Praktikum Dasar Pemrograman*)** at the Department of Information Technology, **Politeknik Negeri Malang**.
